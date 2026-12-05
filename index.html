@@ -1,0 +1,115 @@
+<!-- HTML5 문서임을 브라우저에 알립니다. -->
+<!DOCTYPE html>
+
+<!-- html: 문서 전체를 감싸며 lang="ko"는 한국어 문서임을 뜻합니다. -->
+<html lang="ko">
+    <!-- head: 화면에 직접 표시되지 않는 문서 설정입니다. -->
+    <head>
+        <!-- meta: 한글이 깨지지 않도록 UTF-8 인코딩을 지정합니다. -->
+        <meta charset="UTF-8">
+
+        <!-- meta: 모바일 화면 너비에 맞춰 페이지를 표시합니다. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <!-- title: 브라우저 탭에 표시되는 제목입니다. -->
+        <title>HOME | MY GUITAR LAB</title>
+
+        <!-- link: 외부 CSS 파일을 연결하여 디자인을 적용합니다. -->
+        <link rel="stylesheet" href="style.css">
+
+        <!-- script: 외부 JS 파일을 연결합니다. defer는 HTML 분석 후 실행하도록 합니다. -->
+        <script src="script.js" defer></script>
+    </head>
+
+    <!-- body: 브라우저 화면에 표시되는 내용을 담습니다. -->
+    <body>
+        <!-- header: 페이지 상단의 로고, 메뉴, 버튼을 묶습니다. -->
+        <header>
+            <!-- a: href에 지정한 메인 페이지로 이동합니다. -->
+            <!-- span: LAB 글자에만 별도의 CSS 스타일을 적용합니다. -->
+            <a class="logo" href="index.html">MY GUITAR <span>LAB</span></a>
+
+            <!-- nav: 페이지 이동에 사용하는 메뉴를 묶습니다. -->
+            <nav>
+                <!-- a: 메인 페이지로 이동합니다. -->
+                <a href="index.html">HOME</a>
+
+                <!-- a: 이펙터 원리 소개 페이지로 이동합니다. -->
+                <a href="effects.html">EFFECTS</a>
+
+                <!-- a: 개인 장비 소개 페이지로 이동합니다. -->
+                <a href="gear.html">MY GEAR</a>
+            </nav>
+
+            <!-- button: 클릭하면 JS가 테마를 변경합니다. id는 JS에서 버튼을 찾는 데 사용합니다. -->
+            <!-- aria-label: 화면 읽기 프로그램에 버튼의 목적을 전달합니다. -->
+            <button id="theme" aria-label="화면 테마 변경">☀ 테마 변경</button>
+        </header>
+
+        <!-- main: 페이지의 핵심 내용을 담습니다. -->
+        <main>
+            <!-- section: 첫 번째 소개 영역입니다. class는 CSS 스타일을 연결하는 이름입니다. -->
+            <section class="hero">
+                <!-- div: 소개 문구와 링크를 하나의 그룹으로 묶습니다. -->
+                <div>
+                    <!-- p: 짧은 소개 문구를 표시합니다. -->
+                    <p class="eyebrow">TONE / MUSIC / GEAR</p>
+
+                    <!-- h1: 페이지의 가장 중요한 제목입니다. br은 줄바꿈을 만듭니다. -->
+                    <h1>기타, 그리고<br>소리를 만드는<br> 기술.</h1>
+
+                    <!-- p: 홈페이지의 목적을 설명하는 문단입니다. -->
+                    <p>기타 이펙터가 소리를 바꾸는 원리를 알아보고, 나만의 장비와<br> 음악 이야기를 기록합니다.</p>
+
+                    <!-- a: 이펙터 페이지로 이동하는 링크이며 cta 클래스가 버튼처럼 꾸며 줍니다. -->
+                    <a class="cta" href="effects.html">이펙터 알아보기 →</a>
+                </div>
+
+                <!-- img: images 폴더의 기타 그림을 표시합니다. alt는 이미지 대체 설명입니다. -->
+                <img src="images/guitar.jpeg" alt="일렉트릭 기타 일러스트">
+            </section>
+
+            <!-- section: 두 번째 영역으로 세부 페이지를 소개합니다. -->
+            <section>
+                <!-- p: 영역의 짧은 안내 문구입니다. -->
+                <p class="eyebrow">EXPLORE</p>
+
+                <!-- h2: 주요 제목보다 한 단계 낮은 영역 제목입니다. -->
+                <h2>나의 기타 연구실</h2>
+
+                <!-- div: 두 소개 카드를 묶고 grid 클래스에 연결된 CSS로 배치합니다. -->
+                <div class="grid">
+                    <!-- article: 독립적으로 읽을 수 있는 이펙터 소개 카드입니다. -->
+                    <article>
+                        <!-- h3: 카드의 제목입니다. -->
+                        <h3>01 / EFFECTS</h3>
+
+                        <!-- p: 카드의 설명 문단입니다. -->
+                        <p>왜곡부터 공간계까지, 소리의 변화 원리를 알아봅니다.</p>
+
+                        <!-- a: 이펙터 상세 페이지로 이동합니다. -->
+                        <a href="effects.html">자세히 보기 →</a>
+                    </article>
+
+                    <!-- article: 개인 장비 소개 카드입니다. -->
+                    <article>
+                        <!-- h3: 카드의 제목입니다. -->
+                        <h3>02 / MY GEAR</h3>
+
+                        <!-- p: 장비 소개 페이지의 설명입니다. -->
+                        <p>기타와 페달, 나만의 사운드를 만드는 장비를 소개합니다.</p>
+
+                        <!-- a: 개인 장비 상세 페이지로 이동합니다. -->
+                        <a href="gear.html">자세히 보기 →</a>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!-- footer: 페이지 하단에 사이트 정보와 저장소 링크를 표시합니다. -->
+        <footer>MY GUITAR LAB · 기타와 소리에 관한 기록<br>
+            <!-- a: GitHub 저장소 링크입니다. YOUR-ID와 YOUR-REPO를 실제 값으로 수정하세요. -->
+            <a href="https://github.com/YOUR-ID/YOUR-REPO">GitHub 저장소 (주소 수정 필요)</a>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,121 @@
+<!-- HTML5 문서임을 선언합니다. -->
+<!DOCTYPE html>
+
+<!-- html: 문서 전체를 감싸며 lang="ko"는 한국어를 의미합니다. -->
+<html lang="ko">
+    <!-- head: 브라우저에 필요한 문서 설정을 담습니다. -->
+    <head>
+        <!-- meta: UTF-8 인코딩을 지정하여 한글 깨짐을 방지합니다. -->
+        <meta charset="utf-8">
+
+        <!-- meta: 모바일 화면 너비에 맞춰 표시하도록 설정합니다. -->
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+
+        <!-- title: 브라우저 탭에 표시되는 제목입니다. -->
+        <title>MY GEAR | MY GUITAR LAB</title>
+
+        <!-- link: href로 외부 CSS 파일을 연결합니다. -->
+        <link href="style.css" rel="stylesheet">
+
+        <!-- script: 외부 JavaScript를 연결하며 defer는 HTML 분석 후 실행하도록 합니다. -->
+        <script defer="" src="script.js"></script>
+    </head>
+
+    <!-- body: 실제 화면에 표시되는 내용을 담습니다. -->
+    <body>
+        <!-- header: 상단 로고, 메뉴, 테마 버튼을 묶습니다. -->
+        <header>
+            <!-- a: href에 지정한 페이지로 이동합니다. class="logo"는 로고 스타일을 지정합니다. span은 LAB 글자를 따로 꾸밉니다. -->
+            <a class="logo" href="index.html">MY GUITAR <span>LAB</span></a>
+
+            <!-- nav: 페이지 이동 메뉴를 묶습니다. -->
+            <nav>
+                <!-- a: href에 지정한 페이지로 이동합니다.  -->
+                <a href="index.html">HOME</a>
+
+                <!-- a: href에 지정한 페이지로 이동합니다.  -->
+                <a href="effects.html">EFFECTS</a>
+
+                <!-- a: href에 지정한 페이지로 이동합니다.  -->
+                <a href="gear.html">MY GEAR</a>
+            </nav>
+
+            <!-- button: id="theme"는 JS에서 테마 변경 버튼을 찾는 데 사용하며 aria-label은 접근성 설명입니다. -->
+            <button aria-label="화면 테마 변경" id="theme">☀ 테마 변경</button>
+        </header>
+
+        <!-- main: 페이지의 핵심 내용을 담습니다. -->
+        <main>
+            <!-- p: class="eyebrow"는 작은 영문 제목의 CSS 스타일을 지정합니다. -->
+            <p class="eyebrow">PERSONAL COLLECTION</p>
+
+            <!-- h1: 페이지의 가장 중요한 제목입니다. -->
+            <h1>나의 기타 장비</h1>
+
+            <!-- div: class="grid"를 CSS에서 사용하여 카드들을 배치합니다. -->
+            <div class="grid">
+                <!-- article: 각 장비 또는 이펙터를 독립적인 카드로 구성합니다. -->
+                <article>
+                    <!-- img: src는 이미지 경로, alt는 대체 설명, class="gear"는 CSS 스타일 지정에 사용합니다. -->
+                    <img alt="나의 기타 예시 일러스트" class="gear" src="images/guitar2.jpeg">
+
+                    <!-- p: class="eyebrow"는 작은 영문 제목의 CSS 스타일을 지정합니다. -->
+                    <p class="eyebrow">GUITAR</p>
+
+                    <!-- h2: 각 콘텐츠의 제목입니다. -->
+                    <h2>나의 기타</h2>
+
+                    <!-- p: 설명 문단을 표시합니다. -->
+                    <p>모델명: Fender American Professional 2</p>
+
+                    <!-- p: 설명 문단을 표시합니다. -->
+                    <p>스무 살 생일선물로 받았습니다.<br> 앞으로 효도 열심히 해드려야겠습니다.</p>
+
+                    <p>가격 : 240만원</p>
+                </article>
+
+                <!-- article: 각 장비 또는 이펙터를 독립적인 카드로 구성합니다. -->
+                <article>
+                    <!-- img: src는 이미지 경로, alt는 대체 설명, class="gear"는 CSS 스타일 지정에 사용합니다. -->
+                    <img alt="나의 이펙터 예시 일러스트" class="gear" src="images/gp100.jpg">
+
+                    <!-- p: class="eyebrow"는 작은 영문 제목의 CSS 스타일을 지정합니다. -->
+                    <p class="eyebrow">PEDAL</p>
+
+                    <!-- h2: 각 콘텐츠의 제목입니다. -->
+                    <h2>나의 이펙터</h2>
+
+                    <!-- p: 설명 문단을 표시합니다. -->
+                    <p>모델명: VALETON GP100</p>
+
+                    <!-- p: 설명 문단을 표시합니다. -->
+                    <p>입문용 멀티이펙터(여러 이펙터를 사용할 수 있는 장치)지만 엄청난 범용성을 갖고 있습니다.<br>고등학생시절 민생지원금 나왔을 때 용돈 조금 얹어서 구매했습니다 ㅎㅎ</p>
+
+                    <p>가격: 25만원</p>
+                </article>
+
+            </div>
+
+            <!-- section: 관련 내용을 하나의 주제별 영역으로 묶습니다. -->
+            <section>
+                <!-- h2: 각 콘텐츠의 제목입니다. -->
+                <h2>시그널 체인 예시</h2>
+
+                <!-- p: class="chain"은 장비 연결 순서의 스타일을 지정합니다. -->
+                <p class="chain">기타 → 드라이브 계열 이펙터→ 공간계열 이펙터 → 앰프</p>
+
+            </section>
+        </main>
+
+        <!-- footer: 페이지 하단의 사이트 정보와 저장소 링크를 담습니다. -->
+        <footer>
+            MY GUITAR LAB · 기타와 소리에 관한 기록
+
+            <!-- br: 줄바꿈을 합니다. -->
+            <br>
+
+            <!-- a: href에 지정한 페이지로 이동합니다. 실제 GitHub 저장소 주소로 수정하세요. -->
+            <a href="https://github.com/YOUR-ID/YOUR-REPO">GitHub 저장소 (주소 수정 필요)</a>
+        </footer>
+    </body>
+</html>

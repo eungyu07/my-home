@@ -1,0 +1,178 @@
+<!-- HTML5 문서임을 선언합니다. -->
+<!DOCTYPE html>
+
+<!-- html: 문서 전체를 감싸며 lang="ko"는 한국어를 의미합니다. -->
+<html lang="ko">
+    <!-- head: 브라우저에 필요한 문서 설정을 담습니다. -->
+    <head>
+        <!-- meta: UTF-8 인코딩을 지정하여 한글 깨짐을 방지합니다. -->
+        <meta charset="utf-8">
+
+        <!-- meta: 모바일 화면 너비에 맞춰 표시하도록 설정합니다. -->
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+
+        <!-- title: 브라우저 탭에 표시되는 제목입니다. -->
+        <title>EFFECTS | MY GUITAR LAB</title>
+
+        <!-- link: href로 외부 CSS 파일을 연결합니다. -->
+        <link href="style.css" rel="stylesheet">
+
+        <!-- script: 외부 JavaScript를 연결하며 defer는 HTML 분석 후 실행하도록 합니다. -->
+        <script defer="" src="script.js"></script>
+    </head>
+
+    <!-- body: 실제 화면에 표시되는 내용을 담습니다. -->
+    <body>
+        <!-- header: 상단 로고, 메뉴, 테마 버튼을 묶습니다. -->
+        <header>
+            <!-- a: href에 지정한 페이지로 이동합니다. class="logo"는 로고 스타일을 지정합니다. span은 LAB 글자를 따로 꾸밉니다. -->
+            <a class="logo" href="index.html">MY GUITAR <span>LAB</span></a>
+
+            <!-- nav: 페이지 이동 메뉴를 묶습니다. -->
+            <nav>
+                <!-- a: href에 지정한 페이지로 이동합니다.  -->
+                <a href="index.html">HOME</a>
+
+                <!-- a: href에 지정한 페이지로 이동합니다.  -->
+                <a href="effects.html">EFFECTS</a>
+
+                <!-- a: href에 지정한 페이지로 이동합니다.  -->
+                <a href="gear.html">MY GEAR</a>
+            </nav>
+
+            <!-- button: id="theme"는 JS에서 테마 변경 버튼을 찾는 데 사용하며 aria-label은 접근성 설명입니다. -->
+            <button aria-label="화면 테마 변경" id="theme">☀ 테마 변경</button>
+        </header>
+
+        <!-- main: 페이지의 핵심 내용을 담습니다. -->
+        <main>
+            <!-- p: class="eyebrow"는 작은 영문 제목의 CSS 스타일을 지정합니다. -->
+            <p class="eyebrow">THE SCIENCE OF SOUND</p>
+
+            <!-- h1: 페이지의 가장 중요한 제목입니다. -->
+            <h1>이펙터의 원리</h1>
+
+            <!-- p: 설명 문단을 표시합니다. -->
+            <p>이펙터란 악기나 오디오 신호의 소리를 변조하고 가공해 원하는 음색과 효과를 만들어내는 전자장치입니다.<br>카드의 버튼을 눌러 작동 원리를 확인하세요.</p>
+
+            <!-- div: class="grid"를 CSS에서 사용하여 카드들을 배치합니다. -->
+            <div class="grid">
+                <!-- article: 각 장비 또는 이펙터를 독립적인 카드로 구성합니다. -->
+                <article>
+                    <!-- p: class="eyebrow"는 작은 영문 제목의 CSS 스타일을 지정합니다. -->
+                    <p class="eyebrow">Overdrive</p>
+
+                    <!-- h2: 각 콘텐츠의 제목입니다. -->
+                    <h2>오버드라이브</h2>
+
+                    <!-- button: class="toggle"은 JS에서 원리 보기 버튼을 찾는 데 사용합니다. aria-expanded는 펼침 상태를 나타냅니다. -->
+                    <button aria-expanded="false" class="toggle">원리 보기</button>
+
+                    <!-- p: class="detail"은 원리 설명 영역이며 hidden은 처음에 숨겨 둡니다. 버튼 클릭으로 JS가 표시 상태를 변경합니다. -->
+                    <p class="detail" hidden="">신호의 큰 부분을 비교적 부드럽게 제한하는 클리핑으로 배음을 더해 따뜻한 왜곡을 만듭니다.</p>
+                </article>
+
+                <!-- article: 각 장비 또는 이펙터를 독립적인 카드로 구성합니다. -->
+                <article>
+                    <!-- p: class="eyebrow"는 작은 영문 제목의 CSS 스타일을 지정합니다. -->
+                    <p class="eyebrow">Distortion</p>
+
+                    <!-- h2: 각 콘텐츠의 제목입니다. -->
+                    <h2>디스토션</h2>
+
+                    <!-- button: class="toggle"은 JS에서 원리 보기 버튼을 찾는 데 사용합니다. aria-expanded는 펼침 상태를 나타냅니다. -->
+                    <button aria-expanded="false" class="toggle">원리 보기</button>
+
+                    <!-- p: class="detail"은 원리 설명 영역이며 hidden은 처음에 숨겨 둡니다. 버튼 클릭으로 JS가 표시 상태를 변경합니다. -->
+                    <p class="detail" hidden="">강한 증폭과 클리핑으로 파형을 크게 변형해 거칠고 압축된 소리를 만듭니다.</p>
+                </article>
+
+                <!-- article: 각 장비 또는 이펙터를 독립적인 카드로 구성합니다. -->
+                <article>
+                    <!-- p: class="eyebrow"는 작은 영문 제목의 CSS 스타일을 지정합니다. -->
+                    <p class="eyebrow">Fuzz</p>
+
+                    <!-- h2: 각 콘텐츠의 제목입니다. -->
+                    <h2>퍼즈</h2>
+
+                    <!-- button: class="toggle"은 JS에서 원리 보기 버튼을 찾는 데 사용합니다. aria-expanded는 펼침 상태를 나타냅니다. -->
+                    <button aria-expanded="false" class="toggle">원리 보기</button>
+
+                    <!-- p: class="detail"은 원리 설명 영역이며 hidden은 처음에 숨겨 둡니다. 버튼 클릭으로 JS가 표시 상태를 변경합니다. -->
+                    <p class="detail" hidden="">강한 비선형 왜곡으로 파형을 사각파에 가까운 형태로 만들기도 하며 독특한 질감을 냅니다.</p>
+                </article>
+
+                <!-- article: 각 장비 또는 이펙터를 독립적인 카드로 구성합니다. -->
+                <article>
+                    <!-- p: class="eyebrow"는 작은 영문 제목의 CSS 스타일을 지정합니다. -->
+                    <p class="eyebrow">Compressor</p>
+
+                    <!-- h2: 각 콘텐츠의 제목입니다. -->
+                    <h2>컴프레서</h2>
+
+                    <!-- button: class="toggle"은 JS에서 원리 보기 버튼을 찾는 데 사용합니다. aria-expanded는 펼침 상태를 나타냅니다. -->
+                    <button aria-expanded="false" class="toggle">원리 보기</button>
+
+                    <!-- p: class="detail"은 원리 설명 영역이며 hidden은 처음에 숨겨 둡니다. 버튼 클릭으로 JS가 표시 상태를 변경합니다. -->
+                    <p class="detail" hidden="">일정 수준 이상의 신호를 줄여 큰 소리와 작은 소리의 차이를 좁힙니다.</p>
+                </article>
+
+                <!-- article: 각 장비 또는 이펙터를 독립적인 카드로 구성합니다. -->
+                <article>
+                    <!-- p: class="eyebrow"는 작은 영문 제목의 CSS 스타일을 지정합니다. -->
+                    <p class="eyebrow">Chorus</p>
+
+                    <!-- h2: 각 콘텐츠의 제목입니다. -->
+                    <h2>코러스</h2>
+
+                    <!-- button: class="toggle"은 JS에서 원리 보기 버튼을 찾는 데 사용합니다. aria-expanded는 펼침 상태를 나타냅니다. -->
+                    <button aria-expanded="false" class="toggle">원리 보기</button>
+
+                    <!-- p: class="detail"은 원리 설명 영역이며 hidden은 처음에 숨겨 둡니다. 버튼 클릭으로 JS가 표시 상태를 변경합니다. -->
+                    <p class="detail" hidden="">짧은 지연 시간과 그 변화를 이용한 복제 신호를 원음과 섞어 여러 기타가 연주하는 듯한 효과를 냅니다.</p>
+                </article>
+
+                <!-- article: 각 장비 또는 이펙터를 독립적인 카드로 구성합니다. -->
+                <article>
+                    <!-- p: class="eyebrow"는 작은 영문 제목의 CSS 스타일을 지정합니다. -->
+                    <p class="eyebrow">Delay</p>
+
+                    <!-- h2: 각 콘텐츠의 제목입니다. -->
+                    <h2>딜레이</h2>
+
+                    <!-- button: class="toggle"은 JS에서 원리 보기 버튼을 찾는 데 사용합니다. aria-expanded는 펼침 상태를 나타냅니다. -->
+                    <button aria-expanded="false" class="toggle">원리 보기</button>
+
+                    <!-- p: class="detail"은 원리 설명 영역이며 hidden은 처음에 숨겨 둡니다. 버튼 클릭으로 JS가 표시 상태를 변경합니다. -->
+                    <p class="detail" hidden="">입력 신호를 저장했다가 일정 시간 뒤 재생하며 피드백으로 반복음을 만듭니다.</p>
+                </article>
+
+                <!-- article: 각 장비 또는 이펙터를 독립적인 카드로 구성합니다. -->
+                <article>
+                    <!-- p: class="eyebrow"는 작은 영문 제목의 CSS 스타일을 지정합니다. -->
+                    <p class="eyebrow">Reverb</p>
+
+                    <!-- h2: 각 콘텐츠의 제목입니다. -->
+                    <h2>리버브</h2>
+
+                    <!-- button: class="toggle"은 JS에서 원리 보기 버튼을 찾는 데 사용합니다. aria-expanded는 펼침 상태를 나타냅니다. -->
+                    <button aria-expanded="false" class="toggle">원리 보기</button>
+
+                    <!-- p: class="detail"은 원리 설명 영역이며 hidden은 처음에 숨겨 둡니다. 버튼 클릭으로 JS가 표시 상태를 변경합니다. -->
+                    <p class="detail" hidden="">공간에서 발생하는 수많은 반사음과 잔향을 모사해 공간감을 만듭니다.</p>
+                </article>
+            </div>
+        </main>
+
+        <!-- footer: 페이지 하단의 사이트 정보와 저장소 링크를 담습니다. -->
+        <footer>
+            MY GUITAR LAB · 기타와 소리에 관한 기록
+
+            <!-- br: 줄바꿈을 합니다. -->
+            <br>
+
+            <!-- a: href에 지정한 페이지로 이동합니다. 실제 GitHub 저장소 주소로 수정하세요. -->
+            <a href="https://github.com/YOUR-ID/YOUR-REPO">GitHub 저장소 (주소 수정 필요)</a>
+        </footer>
+    </body>
+</html>
